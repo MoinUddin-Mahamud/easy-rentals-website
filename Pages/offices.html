@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Offices | Easy Rentals</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9ff;
+      margin: 0;
+      padding-top: 72px;
+      padding-bottom: 72px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin: 40px 20px;
+    }
+    .section-header h2 {
+      font-size: 28px;
+      color: #1c1f4a;
+    }
+    .section-header p {
+      font-size: 16px;
+      color: #555;
+    }
+
+    .image-gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+    .image-gallery img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .property-table {
+      width: 90%;
+      max-width: 1000px;
+      margin: 40px auto 100px;
+      border-collapse: collapse;
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .property-table th, .property-table td {
+      padding: 14px 16px;
+      border-bottom: 1px solid #eee;
+    }
+    .property-table th {
+      background: #3949ab;
+      color: #fff;
+      font-weight: bold;
+    }
+    .property-table tr:hover {
+      background: #f4f6ff;
+    }
+
+        .form-box {
+      width: 90%;
+      max-width: 380px;
+      background: #fff;
+      padding: 22px;
+      margin: 30px auto;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      display: none;
+    }
+    .form-box:target {
+      display: block;
+    }
+    .form-box h3 {
+      text-align: center;
+      margin-bottom: 12px;
+      color: #1c1f4a;
+    }
+    .form-box label {
+      display: block;
+      margin-top: 10px;
+      font-size: 14px;
+      color: #333;
+    }
+    .form-box input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .form-box button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 16px;
+      background: #3949ab;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .form-box button:hover {
+      background: #2c3e90;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo" style="display:flex;align-items:center;text-decoration:none;color:rgb(226, 223, 14);">
+      <img src="../Images/logo.png" alt="Easy Rentals logo" style="width:48px;border-radius:50%;margin-right:10px;">
+      <span style="font-size:20px;font-weight:bold;">Easy Rentals</span>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+          <a class="active" href="properties.html">Properties ▾</a>
+          <div class="dropdown-content">
+            <a href="family-apartments.html">Family Apartments</a>
+            <a class="active" href="offices.html">Offices</a>
+            <a href="shops.html">Shops</a>
+            <a href="bachelor-rooms.html">Bachelor Rooms</a>
+          </div>
+        </li>
+        <li><a href="owners.html">Owners</a></li>
+        <li><a href="renters.html">Renters</a></li>
+        <li><a href="payment.html">Payment</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="auth-buttons">
+      <a href="#login" class="btn btn-login">Login</a>
+      <a href="#signup" class="btn btn-signup">Sign Up</a>
+      <a href="#logout" class="btn btn-logout">Logout</a>
+    </div>
+  </div>
+</header>
+
+<section class="section-header">
+  <h2>Office Spaces</h2>
+  <p>Modern and professional office spaces for startups, agencies, and enterprises.</p>
+</section>
+
+<section class="image-gallery">
+  <img src="../Images/officeImg2.jpg" alt="Office 1">
+  <img src="../Images/officeImg4.jpg" alt="Office 2">
+  <img src="../Images/officeImg3.jpg" alt="Office 3">
+</section>
+
+<table class="property-table">
+  <thead>
+    <tr>
+      <th>🏢 Office Name</th>
+      <th>📍 Location</th>
+      <th>💰 Rent (৳)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Banani Business Hub</td>
+      <td>Dhaka</td>
+      <td>60,000</td>
+    </tr>
+    <tr>
+      <td>Tech Tower</td>
+      <td>Chattogram</td>
+      <td>55,000</td>
+    </tr>
+    <tr>
+      <td>Startup Studio</td>
+      <td>Khulna</td>
+      <td>40,000</td>
+    </tr>
+  </tbody>
+</table>
+
+<section id="login" class="form-box">
+  <h3>Login</h3>
+  <form>
+    <label>Email</label>
+    <input type="email" required>
+    <label>Password</label>
+    <input type="password" required>
+    <button type="submit">Login</button>
+  </form>
+</section>
+
+<section id="signup" class="form-box">
+  <h3>Sign Up</h3>
+  <form>
+    <label>Full Name</label>
+    <input type="text" required>
+    <label>Email</label>
+    <input type="email" required>
+    <label>Birthdate</label>
+    <input type="date" required>
+    <label>Password</label>
+    <input type="password" required>
+    <label>Confirm Password</label>
+    <input type="password" required>
+    <button type="submit">Sign Up</button>
+  </form>
+</section>
+
+<section id="logout" class="form-box">
+  <h3>Logout</h3>
+  <form action="index.html" method="get">
+    <button type="submit">Logout</button>
+  </form>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-address">
+      <h4>© Easy Rentals</h4>
+      <p> Motijheel, Dhaka</p>
+      <p>Phone: +880 1711-000111</p>
+      <p>Email: headoffice@easyrentals.com</p>
+  </div>
+</footer>
+
+</body>
+</html>

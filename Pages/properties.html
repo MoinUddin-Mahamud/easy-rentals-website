@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Easy Rentals | Properties</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../CSS/style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9ff;
+      margin: 0;
+      padding-top: 72px;
+      padding-bottom: 72px;
+    }
+
+    .page-header {
+      text-align: center;
+      margin: 40px 20px 20px;
+    }
+    .page-header h2 {
+      font-size: 28px;
+      color: #1c1f4a;
+      margin-bottom: 10px;
+    }
+    .page-header p {
+      font-size: 16px;
+      color: #555;
+    }
+
+    .image-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      margin-bottom: 40px;
+    }
+    .image-gallery img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .property-table {
+      width: 90%;
+      max-width: 1000px;
+      margin: 0 auto 100px;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .property-table th, .property-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+    .property-table th {
+      background-color: #3949ab;
+      color: white;
+      font-weight: bold;
+    }
+    .property-table tr:hover {
+      background-color: #f4f6ff;
+    }
+
+    /* Forms */
+    .form-box {
+      display: none;
+      background: white;
+      width: 320px;
+      margin: 40px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+    .form-box:target {
+      display: block;
+    }
+    .form-box fieldset {
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      padding: 15px;
+    }
+    .form-box legend {
+      font-weight: bold;
+      color: #3949ab;
+      padding: 0 6px;
+    }
+    .form-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .form-box button {
+      background: #3949ab;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .form-box button:hover {
+      background: #2c3e90;
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo" style="display:flex;align-items:center;text-decoration:none;color:rgb(226, 223, 14);">
+      <img src="../Images/logo.png" alt="Easy Rentals logo" style="width:48px;border-radius:50%;margin-right:10px;">
+      <span style="font-size:20px;font-weight:bold;">Easy Rentals</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+          <a class="active" href="properties.html">Properties ▾</a>
+          <div class="dropdown-content">
+            <a href="family-apartments.html">Family Apartments</a>
+            <a href="offices.html">Offices</a>
+            <a href="shops.html">Shops</a>
+            <a href="bachelor-rooms.html">Bachelor Rooms</a>
+          </div>
+        </li>
+        <li><a href="owners.html">Owners</a></li>
+        <li><a href="renters.html">Renters</a></li>
+        <li><a href="payment.html">Payment</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="auth-buttons">
+      <a href="#login" class="btn btn-login">Login</a>
+      <a href="#signup" class="btn btn-signup">Sign Up</a>
+      <a href="#logout" class="btn btn-logout">Logout</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <h2>Available Properties</h2>
+  <p>Explore our latest rental listings across Bangladesh with updated pricing and locations.</p>
+</section>
+
+<section class="image-gallery">
+  <img src="../Images/pexels-zachtheshoota-1838640.jpg" alt="Family Apartment">
+  <img src="../Images/officeImg4.jpg" alt="Office Space">
+  <img src="../Images/shopImg2.jpg" alt="Retail Shop">
+  <img src="../Images/bachelor3.jpg" alt="Bachelor Room">
+</section>
+
+<table class="property-table">
+  <thead>
+    <tr>
+      <th>🏠 Property Name</th>
+      <th>📍 Location</th>
+      <th>💰 Rent (৳)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gulshan Family Apartment</td>
+      <td>Dhaka</td>
+      <td>45,000</td>
+    </tr>
+    <tr>
+      <td>Banani Office Suite</td>
+      <td>Dhaka</td>
+      <td>60,000</td>
+    </tr>
+    <tr>
+      <td>New Market Retail Shop</td>
+      <td>Chattogram</td>
+      <td>21,000</td>
+    </tr>
+    <tr>
+      <td>Bachelor Room - New</td>
+      <td>Chattogram</td>
+      <td>12,000</td>
+    </tr>
+    <tr>
+      <td>Luxury Flat - Agrabad</td>
+      <td>Chattogram</td>
+      <td>65,000</td>
+    </tr>
+    <tr>
+      <td>Shared Room - Mirpur</td>
+      <td>Dhaka</td>
+      <td>8,500</td>
+    </tr>
+  </tbody>
+</table>
+
+<section id="login" class="form-box">
+  <fieldset>
+    <legend>Login</legend>
+    <form>
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </fieldset>
+</section>
+
+<section id="signup" class="form-box">
+  <fieldset>
+    <legend>Sign Up</legend>
+    <form>
+      <input type="text" name="fullname" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="contact" placeholder="Contact No" required>
+      <input type="date" name="dob" placeholder="Date of Birth" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <input type="password" name="repassword" placeholder="Re-enter Password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+  </fieldset>
+</section>
+
+<section id="logout" class="form-box">
+  <fieldset>
+    <legend>Logout</legend>
+    <form action="index.html" method="get">
+      <button type="submit">Logout</button>
+    </form>
+  </fieldset>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-address">
+      <h4>© Easy Rentals</h4>
+      <p> Motijheel, Dhaka</p>
+      <p>Phone: +880 1711-000111</p>
+      <p>Email: headoffice@easyrentals.com</p>
+  </div>
+</footer>
+
+</body>
+</html>

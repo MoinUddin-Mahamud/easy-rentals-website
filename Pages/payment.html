@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment | Easy Rentals</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../CSS/style.css">
+
+    <style>
+    body { font-family: Arial, sans-serif; background: #f8f9ff; margin: 0; padding-top: 72px; padding-bottom: 72px; }
+    .section-header { text-align: center; margin: 40px 20px 20px; }
+    .section-header h2 { font-size: 28px; color: #1c1f4a; margin-bottom: 10px; }
+    .section-header p { font-size: 16px; color: #555; }
+
+    .payment-options {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 20px;
+    }
+    .payment-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      width: 220px;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.2s ease;
+    }
+    .payment-card:hover { transform: translateY(-5px); }
+    .payment-card img { width: 80px; height: 80px; object-fit: contain; margin-bottom: 12px; }
+    .payment-card h4 { font-size: 18px; color: #1c1f4a; margin-bottom: 8px; }
+    .payment-card a { text-decoration: none; color: #3949ab; font-weight: bold; }
+
+        .form-box {
+      display: none;
+      background: white;
+      width: 320px;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+    .form-box h3 { margin-bottom: 12px; font-size: 20px; color: #1c1f4a; }
+    .form-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .form-box button {
+      background: #3949ab;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .form-box button:hover { background: #2c3e90; }
+
+        .form-box:target { display: block; }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo" style="display:flex;align-items:center;text-decoration:none;color:rgb(226, 223, 14);">
+      <img src="../Images/logo.png" alt="Easy Rentals logo" style="width:48px;border-radius:50%;margin-right:10px;">
+      <span style="font-size:20px;font-weight:bold;">Easy Rentals</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+          <a href="properties.html">Properties ▾</a>
+          <div class="dropdown-content">
+            <a href="family-apartments.html">Family Apartments</a>
+            <a href="offices.html">Offices</a>
+            <a href="shops.html">Shops</a>
+            <a href="bachelor-rooms.html">Bachelor Rooms</a>
+          </div>
+        </li>
+        <li><a href="owners.html">Owners</a></li>
+        <li><a href="renters.html">Renters</a></li>
+        <li><a class="active" href="payment.html">Payment</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="auth-buttons">
+      <a href="#login" class="btn btn-login">Login</a>
+      <a href="#signup" class="btn btn-signup">Sign Up</a>
+      <a href="#logout" class="btn btn-logout">Logout</a>
+    </div>
+  </div>
+</header>
+
+<section class="section-header">
+  <h2>Payment Options</h2>
+  <p>Choose your preferred payment method to complete your rental transactions securely.</p>
+</section>
+
+<section class="payment-options">
+  <div class="payment-card">
+    <img src="../Images/bkash-logo-png_seeklogo-382709.png" alt="bKash Logo">
+    <h4>bKash</h4>
+    <a href="#bkash-form">Pay Now</a>
+  </div>
+  <div class="payment-card">
+    <img src="../Images/nagad.png" alt="Nagad Logo">
+    <h4>Nagad</h4>
+    <a href="#nagad-form">Pay Now</a>
+  </div>
+  <div class="payment-card">
+    <img src="../Images/Upaylogo.png" alt="Upay Logo">
+    <h4>Upay</h4>
+    <a href="#upay-form">Pay Now</a>
+  </div>
+  <div class="payment-card">
+    <img src="../Images/cardlogo.jfif" alt="Card Logo">
+    <h4>Debit/Credit Card</h4>
+    <a href="#card-form">Pay Now</a>
+  </div>
+  <div class="payment-card">
+    <img src="../Images/mobilebanking.jfif" alt="Mobile Banking Logo">
+    <h4>Mobile Banking</h4>
+    <a href="#mobile-form">Pay Now</a>
+  </div>
+</section>
+
+<section id="bkash-form" class="form-box">
+  <h3>bKash Payment</h3>
+  <form>
+    <input type="text" placeholder="Account No" required>
+    <input type="number" placeholder="Amount" required>
+    <input type="password" placeholder="Password" required>
+    <input type="text" placeholder="OTP" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="nagad-form" class="form-box">
+  <h3>Nagad Payment</h3>
+  <form>
+    <input type="text" placeholder="Account No" required>
+    <input type="number" placeholder="Amount" required>
+    <input type="password" placeholder="Password" required>
+    <input type="text" placeholder="OTP" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="upay-form" class="form-box">
+  <h3>Upay Payment</h3>
+  <form>
+    <input type="text" placeholder="Account No" required>
+    <input type="number" placeholder="Amount" required>
+    <input type="password" placeholder="Password" required>
+    <input type="text" placeholder="OTP" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="card-form" class="form-box">
+  <h3>Card Payment</h3>
+  <form>
+    <input type="text" placeholder="Card Number" required>
+    <input type="text" placeholder="Card Holder Name" required>
+    <input type="text" placeholder="Expiry Date (MM/YY)" required>
+    <input type="password" placeholder="CVV" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="mobile-form" class="form-box">
+  <h3>Mobile Banking Payment</h3>
+  <form>
+    <input type="text" placeholder="Account No" required>
+    <input type="number" placeholder="Amount" required>
+    <input type="password" placeholder="Password" required>
+    <input type="text" placeholder="OTP" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="login" class="form-box">
+  <h3>Login</h3>
+  <form>
+    <label>Username</label>
+    <input type="text" required>
+    <label>Password</label>
+    <input type="password" required>
+    <button type="submit">Login</button>
+  </form>
+</section>
+
+ <section id="signup" class="form-box">
+  <h3>Create Account</h3>
+  <form>
+    <label>Name</label>
+    <input type="text" required>
+    <label>Email</label>
+    <input type="email" required>
+    <label>Birthdate</label>
+    <input type="date" required>
+    <label>Password</label>
+    <input type="password" required>
+    <label>Confirm Password</label>
+    <input type="password" required>
+    <button type="submit">Sign Up</button>
+  </form>
+</section>
+
+<section id="logout" class="form-box">
+  <h3>Logout</h3>
+  <form action="index.html" method="get">
+    <button type="submit">Logout</button>
+  </form>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-address">
+      <h4>© Easy Rentals</h4>
+      <p> Motijheel, Dhaka</p>
+      <p>Phone: +880 1711-000111</p>
+      <p>Email: headoffice@easyrentals.com</p>
+  </div>
+</footer>
+
+</body>
+</html>

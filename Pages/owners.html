@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Owners | Easy Rentals</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    <style>
+    body { font-family: Arial, sans-serif; background: #f8f9ff; margin: 0; padding-top: 72px; padding-bottom: 72px; }
+    .section-header { text-align: center; margin: 40px 20px 20px; }
+    .section-header h2 { font-size: 28px; color: #1c1f4a; margin-bottom: 10px; }
+    .section-header p { font-size: 16px; color: #555; }
+
+    .owner-table {
+      width: 95%;
+      max-width: 1100px;
+      margin: 40px auto 100px;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .owner-table th, .owner-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+    .owner-table th {
+      background-color: #3949ab;
+      color: white;
+      font-weight: bold;
+    }
+    .owner-table tr:hover {
+      background-color: #f4f6ff;
+    }
+
+        .form-box {
+      width: 90%;
+      max-width: 380px;
+      background: #fff;
+      padding: 22px;
+      margin: 30px auto;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      display: none;
+    }
+    .form-box:target { display: block; }
+    .form-box h3 {
+      text-align: center;
+      margin-bottom: 12px;
+      color: #1c1f4a;
+    }
+    .form-box label {
+      display: block;
+      margin-top: 10px;
+      font-size: 14px;
+      color: #333;
+    }
+    .form-box input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .form-box button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 16px;
+      background: #3949ab;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .form-box button:hover { background:#2c3e90; }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo" style="display:flex;align-items:center;text-decoration:none;color:rgb(226, 223, 14);">
+      <img src="../Images/logo.png" alt="Easy Rentals logo" style="width:48px;border-radius:50%;margin-right:10px;">
+      <span style="font-size:20px;font-weight:bold;">Easy Rentals</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+          <a href="properties.html">Properties ▾</a>
+          <div class="dropdown-content">
+            <a href="family-apartments.html">Family Apartments</a>
+            <a href="offices.html">Offices</a>
+            <a href="shops.html">Shops</a>
+            <a href="bachelor-rooms.html">Bachelor Rooms</a>
+          </div>
+        </li>
+        <li><a class="active" href="owners.html">Owners</a></li>
+        <li><a href="renters.html">Renters</a></li>
+        <li><a href="payment.html">Payment</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="auth-buttons">
+      <a href="#login" class="btn btn-login">Login</a>
+      <a href="#signup" class="btn btn-signup">Sign Up</a>
+      <a href="#logout" class="btn btn-logout">Logout</a>
+    </div>
+  </div>
+</header>
+
+<section class="section-header">
+  <h2>Property Owners</h2>
+  <p>List of property owners with their rental details and contact information.</p>
+</section>
+
+<table class="owner-table">
+  <thead>
+    <tr>
+      <th>👤 Owner Name</th>
+      <th>🏠 Property Name</th>
+      <th>📍 Location</th>
+      <th>☎️ Contact</th>
+      <th>💰 Total Rent (৳)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mr. Rahman</td>
+      <td>Gulshan Family Apartment</td>
+      <td>Dhaka</td>
+      <td>01711-123456</td>
+      <td>45,000</td>
+    </tr>
+    <tr>
+      <td>Ms. Akter</td>
+      <td>Banani Office Suite</td>
+      <td>Dhaka</td>
+      <td>01822-654321</td>
+      <td>60,000</td>
+    </tr>
+    <tr>
+      <td>Mr. Chowdhury</td>
+      <td>New Market Retail Shop</td>
+      <td>Chattogram</td>
+      <td>01933-987654</td>
+      <td>21,000</td>
+    </tr>
+    <tr>
+      <td>Mr. Karim</td>
+      <td>Bachelor Room - Uttara</td>
+      <td>Dhaka</td>
+      <td>01644-112233</td>
+      <td>12,000</td>
+    </tr>
+    <tr>
+      <td>Mrs. Sultana</td>
+      <td>Luxury Flat - Agrabad</td>
+      <td>Chattogram</td>
+      <td>01555-445566</td>
+      <td>65,000</td>
+    </tr>
+  </tbody>
+</table>
+
+<section id="login" class="form-box">
+  <h3>Login</h3>
+  <form>
+    <label>Username</label>
+    <input type="text" required>
+    <label>Password</label>
+    <input type="password" required>
+    <button type="submit">Login</button>
+  </form>
+</section>
+
+<section id="signup" class="form-box">
+  <h3>Create Account</h3>
+  <form>
+    <label>Name</label>
+    <input type="text" required>
+    <label>Email</label>
+    <input type="email" required>
+    <label>Birthdate</label>
+    <input type="date" required>
+    <label>Password</label>
+    <input type="password" required>
+    <label>Confirm Password</label>
+    <input type="password" required>
+    <button type="submit">Sign Up</button>
+  </form>
+</section>
+
+<section id="logout" class="form-box">
+  <h3>Logout</h3>
+  <form action="index.html" method="get">
+    <button type="submit">Logout</button>
+  </form>
+</section>
+<footer class="site-footer">
+    <div class="footer-address">
+      <h4>© Easy Rentals</h4>
+      <p> Motijheel, Dhaka</p>
+      <p>Phone: +880 1711-000111</p>
+      <p>Email: headoffice@easyrentals.com</p>
+  </div>
+</footer>
+
+</body>
+</html>
