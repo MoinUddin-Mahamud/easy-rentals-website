@@ -108,41 +108,6 @@ myWebsite_Moin/
 
 ---
 
-## 🚀 Getting Started
-
-No installation or build tools needed — it's pure HTML/CSS!
-
-### Run Locally
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/easy-rentals-website.git
-   ```
-
-2. **Open the project folder**
-   ```
-   cd easy-rentals-website/Pages
-   ```
-
-3. **Open `index.html` in your browser**
-   - Double-click `index.html`, or
-   - Right-click → Open with → your browser
-
-That's it — no server, no npm, no setup! ✅
-
-### 🌐 Deploy on GitHub Pages (Free Hosting!)
-
-You can host this website for free using GitHub Pages:
-
-1. Go to your repo on GitHub
-2. Click **Settings** → **Pages**
-3. Under **Source**, select `main` branch and `/Pages` folder
-4. Click **Save** — your site will be live at:
-   ```
-   https://YOUR_USERNAME.github.io/easy-rentals-website/
-   ```
-
----
 
 ## 🎨 Design Highlights
 
